@@ -1,8 +1,6 @@
-# Sonora
 SONORA — Audible Creation Suite
 
  
-
 An elite AI music studio web app redesigned around the official Sonora identity and integrated with Suno v6-mini (Suno's free-tier v6 model).
 
  
