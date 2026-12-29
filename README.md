@@ -22,7 +22,7 @@ Suno released v6-mini on September 9, 2026 as the free-tier v6 model inside suno
 
 cp .env.example .env
 
-# Add MUSICAPI_KEY=... or AIMUSICAPI_KEY=...
+# Add MUSICAPI_KEY= sk_13d5c170e1a84593b7183f1d2644a41a or AIMUSICAPI_KEY= sk_13d5c170e1a84593b7183f1d2644a41a
 
  
 
